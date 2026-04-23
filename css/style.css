@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    height: 100%;
+    min-height: 100px;
+}
+
+body{
+    height: 100%;
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    font-family: "Work Sans", sans-serif;
+}
+
+main{
+    flex-grow: 1;
+}
+
+.services{
+    text-align: center;
+}
+
+.services-catalog{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.sevices-card{
+    padding: 30px 22px 35px;
+    text-align: center;
+}
+
+.services-img{
+    margin-bottom: 20px;
+}
+
+.container{
+    width: 1135px;
+    background: lightcoral;
+    margin: 0 auto;
+
+}
+
+.services-text{
+    font-size: 16px;
+    line-height: 34px;
+    color: #707273;
+}
